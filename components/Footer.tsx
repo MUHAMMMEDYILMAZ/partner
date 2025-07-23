@@ -4,8 +4,8 @@ import Image from 'next/image';
 
 const Footer = () => {
   return (
-    <div className="container-fluid nav-container ">
-        <div className="d-flex flex-column flex-lg-row justify-content-between align-items-center py-4">
+    <div className="container-fluid nav-container  ">
+        <div className=" p-4 d-flex flex-column flex-lg-row justify-content-between align-items-center py-4">
 
         {/* Logo */}
         <Link className="navbar-brand" href="/">
