@@ -6,7 +6,7 @@ export default function Home() {
   return (
    <div className="homepage py-4">
     <div className="container1">
-      <h1 className="text-center">Welcome to Our Store</h1>
+      <h1 className="text-center text-white">Welcome to Our Store</h1>
       <div className="row py-3">
          <div className='categoriesItems'>
             {cardData.map((item) => (
